@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "EXSEARCH",
+    "slug": "exsearch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.exsearch.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1abc9c",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            { "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" },
+            { "mimeType": "application/vnd.ms-excel" },
+            { "mimeType": "text/csv" }
+          ],
+          "category": ["DEFAULT", "BROWSABLE"]
+        },
+        {
+          "action": "SEND",
+          "data": [
+            { "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" },
+            { "mimeType": "application/vnd.ms-excel" },
+            { "mimeType": "text/csv" }
+          ],
+          "category": ["DEFAULT"]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow EXSEARCH to access your camera to scan barcodes."
+        }
+      ]
+    ]
+  }
+}
